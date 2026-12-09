@@ -62,7 +62,7 @@ def header(w, h, title):
 
 
 def stats_svg(d):
-    w, h = 495, 195
+    w, h = 495, 205
     out = [header(w, h, "GitHub stats")]
     out.append(f'<text x="24" y="38" fill="{TITLE}" font-family="{FONT}" font-size="17" font-weight="600">{esc(d["name"])}&#39;s GitHub Stats</text>')
     rows = [
