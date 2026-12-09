@@ -115,9 +115,9 @@
 
 <p align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdullahMohammedAtta&show_icons=true&theme=tokyonight&hide_border=true&title_color=70a5fd&icon_color=bf91f3" alt="GitHub Stats" width="48%"/>
+  <img src="assets/cards/stats.svg" alt="GitHub Stats" width="48%"/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahMohammedAtta&layout=compact&theme=tokyonight&hide_border=true&title_color=70a5fd" alt="Top Languages" width="48%"/>
+  <img src="assets/cards/top-langs.svg" alt="Top Languages" width="48%"/>
 
 </p>
 
@@ -133,7 +133,7 @@
 
 <p align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahMohammedAtta&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=FFFFFF&hide_border=true" alt="Contribution Graph" width="97%"/>
+  <img src="assets/cards/activity.svg" alt="Contribution Graph" width="97%"/>
 
 </p>
 
